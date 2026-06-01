@@ -1,11 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MY first webpage</title>
-</head>
-<body>
-  <h1>Hello World!</h1>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MY first webpage</title>
+    <script>
+      function add7(baseNumber) {
+        return baseNumber + 7;
+      }
+
+      let result = (number1, number2) => number1 * number2;
+
+      let capit = (word) =>
+        word.charAt(0).toUpperCase() + word.substring(1).toLowerCase();
+
+      let lastLetter = (word) => word.at(-1);
+
+      console.log(add7(10));
+      console.log(result(3, 2));
+      console.log(capit("aBCd"));
+      console.log(lastLetter("abcd"));
+    </script>
+  </head>
+  <body>
+    <h1>Hello World!</h1>
+  </body>
 </html>
